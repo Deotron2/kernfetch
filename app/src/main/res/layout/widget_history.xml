@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kartların altındaki sıcaklık geçmişi (son 1 saat, mini grafik) -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fontFamily="@font/jetbrains_mono"
+    android:lineSpacingExtra="1dp"
+    android:paddingTop="10dp"
+    android:textColor="@color/term_fg"
+    android:textSize="11sp" />

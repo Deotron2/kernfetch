@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kernfetch</string>
+    <string name="widget_description">Your phone\'s live status in a terminal style</string>
+
+    <string name="row_cpu">CPU</string>
+    <string name="row_memory">Memory</string>
+    <string name="row_battery">Battery</string>
+    <string name="row_network">Network</string>
+    <string name="row_storage">Storage</string>
+    <string name="row_apps">Apps</string>
+
+    <string name="battery_charging">charging</string>
+    <string name="battery_discharging">on battery</string>
+    <string name="battery_full">full</string>
+    <string name="battery_not_charging">not charging</string>
+    <string name="battery_health">health</string>
+
+    <string name="thermal">heat</string>
+    <string name="thermal_none">normal</string>
+    <string name="thermal_light">light</string>
+    <string name="thermal_moderate">warm</string>
+    <string name="thermal_severe">hot</string>
+    <string name="thermal_critical">very hot</string>
+    <string name="thermal_emergency">emergency</string>
+    <string name="thermal_shutdown">shutting down</string>
+
+    <string name="wifi">Wi-Fi</string>
+    <string name="mobile">Mobile</string>
+    <string name="vpn_on">VPN on</string>
+
+    <string name="uptime">up %s</string>
+    <string name="updated">updated %s</string>
+    <string name="tap_to_refresh">tap to refresh</string>
+    <string name="open_settings">⚙ settings</string>
+    <string name="history_command">kern@fetch:~$ temp --24h</string>
+    <string name="history_battery">bat</string>
+    <string name="collecting">collecting data…</string>
+    <string name="axis_start">-24h</string>
+    <string name="axis_middle">-12h</string>
+    <string name="axis_now">now</string>
+
+    <string name="unit_days_hours">%1$dd %2$dh</string>
+    <string name="unit_hours_minutes">%1$dh %2$dm</string>
+    <string name="unit_minutes">%1$dm</string>
+
+    <!-- Uygulama ekranı -->
+    <string name="add_widget_hint">Long-press the home screen → Widgets → Kernfetch.</string>
+    <string name="section_rows">Rows</string>
+    <string name="section_sections">Sections</string>
+    <string name="show_clock">Clock and date</string>
+    <string name="show_history">Temperature history (24 hours)</string>
+    <string name="usage_title">Most used apps (optional)</string>
+    <string name="usage_text">To show today\'s most used apps, allow “Usage access”. This information never leaves your phone.</string>
+    <string name="usage_button">Allow usage access</string>
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_text">Kernfetch collects no data: no accounts, ads or analytics. Everything is measured and shown on your phone. The internet permission is used only by ping and traceroute in the terminal, and only if you turn on Network tools. Hardware tests in the terminal run on the phone only and are not recorded; fingerprint data never reaches the app. Saved phone check reports are stored on the phone only, deleted when you uninstall the app, and sent nowhere; sharing is your choice.</string>
+    <string name="refresh_info">The clock is always live. Measurements refresh about every 15 minutes and whenever you tap the widget.</string>
+    <string name="version">Version %s</string>
+    <string name="desc_terminal">Terminal: device_info.sh</string>
+    <string name="desc_overview">Overview: RAM, storage, battery</string>
+    <string name="desc_clock">Clock and overview</string>
+    <string name="desc_ram">RAM usage</string>
+    <string name="desc_storage">Free storage</string>
+    <string name="desc_battery">Battery</string>
+    <string name="desc_net">Network speed</string>
+    <string name="desc_clean">Cleaner: [ RAM ] and [ DISK ] buttons</string>
+    <string name="desc_neofetch">kernfetch: device info with ASCII art</string>
+    <string name="desc_btop">monitor: CPU, memory and storage</string>
+    <string name="desc_brag">Device card: model, chip, RAM, storage</string>
+    <string name="desc_health">Battery health: health, charge speed</string>
+    <string name="desc_trust">Trust: do the phone claims match its hardware?</string>
+    <string name="desc_heat">Heat: CPU and battery temperature</string>
+    <string name="desc_build">Build your own: pick blocks</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Saat: TextClock kendi kendine güncellenir. Widget alçakken gizlenir. -->
+    <LinearLayout
+        android:id="@+id/widget_clock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:fontFamily="@font/jetbrains_mono"
+            android:text="kern@fetch:~$ date"
+            android:textColor="@color/term_green"
+            android:textSize="11sp" />
+
+        <TextClock
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/jetbrains_mono"
+            android:format12Hour="HH:mm"
+            android:format24Hour="HH:mm"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="@color/term_fg"
+            android:textSize="52sp"
+            android:textStyle="bold" />
+
+        <TextClock
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:fontFamily="@font/jetbrains_mono"
+            android:format12Hour="EEEE, d MMMM yyyy"
+            android:format24Hour="EEEE, d MMMM yyyy"
+            android:gravity="center"
+            android:textColor="@color/term_dim"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Telefonun kartı ve sıcaklık geçmişi; uzun olursa widget içinde kaydırılır -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/widget_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@null"
+            android:dividerHeight="0dp"
+            android:scrollbars="none" />
+
+        <TextView
+            android:id="@+id/widget_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/jetbrains_mono"
+            android:text="@string/collecting"
+            android:textColor="@color/term_dim"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/widget_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/jetbrains_mono"
+        android:maxLines="1"
+        android:text="@string/tap_to_refresh"
+        android:textColor="@color/term_dim"
+        android:textSize="10sp" />
+</LinearLayout>

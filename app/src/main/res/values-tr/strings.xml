@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Telefonunun anlık durumu, terminal görünümünde</string>
+
+    <string name="row_cpu">İşlemci</string>
+    <string name="row_memory">Bellek</string>
+    <string name="row_battery">Pil</string>
+    <string name="row_network">Ağ</string>
+    <string name="row_storage">Depolama</string>
+    <string name="row_apps">Uygulamalar</string>
+
+    <string name="battery_charging">şarj oluyor</string>
+    <string name="battery_discharging">pilde</string>
+    <string name="battery_full">dolu</string>
+    <string name="battery_not_charging">şarj beklemede</string>
+    <string name="battery_health">sağlık</string>
+
+    <string name="thermal">ısınma</string>
+    <string name="thermal_none">normal</string>
+    <string name="thermal_light">hafif ılık</string>
+    <string name="thermal_moderate">ılık</string>
+    <string name="thermal_severe">sıcak</string>
+    <string name="thermal_critical">çok sıcak</string>
+    <string name="thermal_emergency">acil</string>
+    <string name="thermal_shutdown">kapanmak üzere</string>
+
+    <string name="wifi">Wi-Fi</string>
+    <string name="mobile">Mobil</string>
+    <string name="vpn_on">VPN açık</string>
+
+    <string name="uptime">açık %s</string>
+    <string name="updated">güncellendi %s</string>
+    <string name="tap_to_refresh">dokun: yenile</string>
+    <string name="open_settings">⚙ ayarlar</string>
+    <string name="history_command">kern@fetch:~$ sicaklik --24sa</string>
+    <string name="history_battery">pil</string>
+    <string name="collecting">veri toplanıyor…</string>
+    <string name="axis_start">-24sa</string>
+    <string name="axis_middle">-12sa</string>
+    <string name="axis_now">şimdi</string>
+
+    <string name="unit_days_hours">%1$dg %2$dsa</string>
+    <string name="unit_hours_minutes">%1$dsa %2$ddk</string>
+    <string name="unit_minutes">%1$ddk</string>
+    <string name="add_widget_hint">Ana ekrana uzun bas → Widget\'lar → Kernfetch.</string>
+    <string name="section_rows">Satırlar</string>
+    <string name="section_sections">Bölümler</string>
+    <string name="show_clock">Saat ve tarih</string>
+    <string name="show_history">Sıcaklık geçmişi (24 saat)</string>
+    <string name="usage_title">En çok kullanılan uygulamalar (isteğe bağlı)</string>
+    <string name="usage_text">Bugün en çok kullandığın uygulamaları göstermek için “Kullanım erişimi” izni ver. Bu bilgi telefonundan hiçbir yere gitmez.</string>
+    <string name="usage_button">Kullanım erişimi ver</string>
+    <string name="privacy_title">Gizlilik</string>
+    <string name="privacy_text">Kernfetch hiçbir veri toplamaz: hesap, reklam ya da istatistik yok. Her şey telefonunda ölçülür ve gösterilir. İnternet izni yalnızca terminaldeki ping ve traceroute içindir ve sadece Ağ araçlarını açarsan kullanılır. Terminaldeki donanım testleri yalnızca telefonda çalışır, kaydedilmez; parmak izi verisi uygulamaya gelmez. Kaydedilen telefon kontrol raporları yalnızca telefonda saklanır, uygulamayı silince silinir, hiçbir yere gönderilmez; paylaşmak senin seçimin.</string>
+    <string name="refresh_info">Saat her zaman canlıdır. Ölçümler yaklaşık 15 dakikada bir ve widget\'a her dokunduğunda yenilenir.</string>
+    <string name="version">Sürüm %s</string>
+    <string name="desc_terminal">Terminal: device_info.sh</string>
+    <string name="desc_overview">Özet: RAM, depolama, pil</string>
+    <string name="desc_clock">Saat ve özet</string>
+    <string name="desc_ram">RAM kullanımı</string>
+    <string name="desc_storage">Boş depolama</string>
+    <string name="desc_battery">Pil</string>
+    <string name="desc_net">Ağ hızı</string>
+    <string name="desc_clean">Temizleyici: [ RAM ] ve [ DISK ] düğmeleri</string>
+    <string name="desc_neofetch">kernfetch: ASCII çizimli cihaz bilgisi</string>
+    <string name="desc_btop">monitor: işlemci, bellek ve depolama</string>
+    <string name="desc_brag">Cihaz kartı: model, çip, RAM, depolama</string>
+    <string name="desc_health">Pil sağlığı: sağlık, şarj hızı</string>
+    <string name="desc_trust">Güven: telefon beyanları donanımıyla tutarlı mı?</string>
+    <string name="desc_heat">Isı: işlemci ve pil sıcaklığı</string>
+    <string name="desc_build">Kendin kur: blokları seç</string>
+</resources>

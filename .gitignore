@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+yukleme-anahtari.jks
+imza.properties
+*.apk
+*.aab
+konsole resim/
+versions/
+.kotlin/

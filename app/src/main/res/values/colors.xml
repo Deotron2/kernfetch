@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_background">#101C2A</color>
+    <!-- Widget: terminal renkleri -->
+    <!-- %80 opak: duvar kâğıdı hafifçe görünsün -->
+    <color name="term_bg">#CC232627</color>
+    <color name="term_green">#1CDC9A</color>
+    <color name="term_fg">#FCFCFC</color>
+    <color name="term_dim">#7F8C8D</color>
+    <color name="term_blue">#3DAEE9</color>
+    <color name="term_border">#5A6366</color>
+</resources>

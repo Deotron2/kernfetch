@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paylaşılan kernfetch resmi ve PDF raporu yalnızca bu klasörden verilir -->
+<paths>
+    <cache-path name="paylas" path="paylas/" />
+    <cache-path name="raporlar" path="reports/" />
+</paths>
